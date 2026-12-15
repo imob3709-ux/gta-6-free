@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA 6 FREE</title>
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .k {
+            display: block;
+            max-width: 100%;
+            max-height: 100vh;
+            object-fit: contain;
+        }
+
+        #play-audio {
+            position: fixed;
+            right: 1rem;
+            bottom: 1rem;
+            padding: 0.75rem 1rem;
+            border: 0;
+            border-radius: 0.5rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <img class="k" src="awikwok.gif" alt="awikwok">
+    <audio id="background-audio" src="cat-laugh-meme-1.mp3" autoplay loop></audio>
+    <script>
+        const audio = document.getElementById("background-audio");
+
+        audio.play().catch(() => {
+            const startAudio = () => {
+                audio.play().catch(console.warn);
+            };
+
+            window.addEventListener("pointerdown", startAudio, {
+                once: true
+            });
+            window.addEventListener("keydown", startAudio, {
+                once: true
+            });
+        });
+    </script>
+</body>
+
+</html>
